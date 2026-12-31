@@ -1389,7 +1389,7 @@ GuildSheetData = {
 ["raider alt"] = true,
 ["officer"] = true,
 },
-["lastExportTime"] = 1798654045,
+["lastExportTime"] = 1798710767,
 ["exportHours"] = 6,
 ["payments"] = {
 ["nextID"] = 158,
@@ -2302,13 +2302,6 @@ GuildSheetData = {
 ["guild"] = "evolve@draenor",
 ["started"] = 1792954249,
 ["id"] = 1,
-["reason"] = "No unpaid payout matched this character's guild note.",
-["acceptedOffer"] = {
-["recipient"] = "Dolanz-TarrenMill",
-["outgoing"] = 0,
-["incoming"] = 0,
-["timestamp"] = 1792954249,
-},
 ["offers"] = {
 {
 ["recipient"] = "Dolanz-TarrenMill",
@@ -2317,8 +2310,15 @@ GuildSheetData = {
 ["incoming"] = 0,
 },
 },
-["state"] = "Completed",
 ["outgoing"] = 0,
+["reason"] = "No unpaid payout matched this character's guild note.",
+["updated"] = 1792954251,
+["acceptedOffer"] = {
+["recipient"] = "Dolanz-TarrenMill",
+["outgoing"] = 0,
+["incoming"] = 0,
+["timestamp"] = 1792954249,
+},
 ["events"] = {
 "TRADE_SHOW",
 "PLAYER_TRADE_MONEY",
@@ -2369,7 +2369,7 @@ GuildSheetData = {
 ["playerAccepted"] = true,
 ["targetAccepted"] = true,
 ["incoming"] = 0,
-["updated"] = 1792954251,
+["state"] = "Completed",
 ["currentReadable"] = true,
 },
 {
@@ -2379,15 +2379,17 @@ GuildSheetData = {
 ["started"] = 1793223818,
 ["id"] = 3,
 ["currentReadable"] = true,
-["updated"] = 1793223819,
-["reason"] = "Guild changed during trade tracking.",
 ["state"] = "Unconfirmed",
-["acceptedOffer"] = {
+["offers"] = {
+{
 ["recipient"] = "Stabrica-TwistingNether",
 ["outgoing"] = 0,
-["timestamp"] = 1793223818,
 ["incoming"] = 0,
+["timestamp"] = 1793223818,
 },
+},
+["updated"] = 1793223819,
+["outgoing"] = 0,
 ["events"] = {
 "TRADE_SHOW",
 "PLAYER_TRADE_MONEY",
@@ -2426,15 +2428,13 @@ GuildSheetData = {
 ["incoming"] = 0,
 ["targetAccepted"] = false,
 ["playerAccepted"] = true,
-["outgoing"] = 0,
-["offers"] = {
-{
+["acceptedOffer"] = {
 ["recipient"] = "Stabrica-TwistingNether",
 ["outgoing"] = 0,
-["incoming"] = 0,
 ["timestamp"] = 1793223818,
+["incoming"] = 0,
 },
-},
+["reason"] = "Guild changed during trade tracking.",
 },
 {
 ["recipient"] = "Stabrica-TwistingNether",
@@ -2443,15 +2443,17 @@ GuildSheetData = {
 ["started"] = 1793223892,
 ["id"] = 6,
 ["currentReadable"] = true,
-["updated"] = 1793223893,
-["reason"] = "No unpaid payout matched this character's guild note.",
 ["state"] = "Completed",
-["acceptedOffer"] = {
+["offers"] = {
+{
 ["recipient"] = "Stabrica-TwistingNether",
 ["outgoing"] = 0,
-["timestamp"] = 1793223892,
 ["incoming"] = 0,
+["timestamp"] = 1793223892,
 },
+},
+["updated"] = 1793223893,
+["outgoing"] = 0,
 ["events"] = {
 "TRADE_SHOW",
 "TRADE_TARGET_ITEM_CHANGED",
@@ -2477,15 +2479,13 @@ GuildSheetData = {
 ["incoming"] = 0,
 ["targetAccepted"] = true,
 ["playerAccepted"] = true,
-["outgoing"] = 0,
-["offers"] = {
-{
+["acceptedOffer"] = {
 ["recipient"] = "Stabrica-TwistingNether",
 ["outgoing"] = 0,
-["incoming"] = 0,
 ["timestamp"] = 1793223892,
+["incoming"] = 0,
 },
-},
+["reason"] = "No unpaid payout matched this character's guild note.",
 },
 {
 ["recipient"] = "Femboyvoker-Draenor",
@@ -2494,15 +2494,17 @@ GuildSheetData = {
 ["started"] = 1793223906,
 ["id"] = 7,
 ["currentReadable"] = true,
-["updated"] = 1793223909,
-["reason"] = "No unpaid payout matched this character's guild note.",
 ["state"] = "Completed",
-["acceptedOffer"] = {
+["offers"] = {
+{
 ["recipient"] = "Femboyvoker-Draenor",
 ["outgoing"] = 0,
-["timestamp"] = 1793223906,
 ["incoming"] = 0,
+["timestamp"] = 1793223906,
 },
+},
+["updated"] = 1793223909,
+["outgoing"] = 0,
 ["events"] = {
 "TRADE_SHOW",
 "TRADE_TARGET_ITEM_CHANGED",
@@ -2541,15 +2543,13 @@ GuildSheetData = {
 ["incoming"] = 0,
 ["targetAccepted"] = false,
 ["playerAccepted"] = true,
-["outgoing"] = 0,
-["offers"] = {
-{
+["acceptedOffer"] = {
 ["recipient"] = "Femboyvoker-Draenor",
 ["outgoing"] = 0,
-["incoming"] = 0,
 ["timestamp"] = 1793223906,
+["incoming"] = 0,
 },
-},
+["reason"] = "No unpaid payout matched this character's guild note.",
 },
 {
 ["recipient"] = "Stabrica-TwistingNether",
@@ -2558,15 +2558,17 @@ GuildSheetData = {
 ["started"] = 1793223942,
 ["id"] = 8,
 ["currentReadable"] = true,
-["updated"] = 1793223944,
-["reason"] = "No unpaid payout matched this character's guild note.",
 ["state"] = "Completed",
-["acceptedOffer"] = {
+["offers"] = {
+{
 ["recipient"] = "Stabrica-TwistingNether",
 ["outgoing"] = 0,
-["timestamp"] = 1793223942,
 ["incoming"] = 0,
+["timestamp"] = 1793223942,
 },
+},
+["updated"] = 1793223944,
+["outgoing"] = 0,
 ["events"] = {
 "TRADE_SHOW",
 "TRADE_TARGET_ITEM_CHANGED",
@@ -2584,15 +2586,13 @@ GuildSheetData = {
 ["incoming"] = 0,
 ["targetAccepted"] = false,
 ["playerAccepted"] = true,
-["outgoing"] = 0,
-["offers"] = {
-{
+["acceptedOffer"] = {
 ["recipient"] = "Stabrica-TwistingNether",
 ["outgoing"] = 0,
-["incoming"] = 0,
 ["timestamp"] = 1793223942,
+["incoming"] = 0,
 },
-},
+["reason"] = "No unpaid payout matched this character's guild note.",
 },
 {
 ["recipient"] = "Femboyvoker-Draenor",
@@ -2601,15 +2601,17 @@ GuildSheetData = {
 ["started"] = 1793223944,
 ["id"] = 9,
 ["currentReadable"] = true,
-["updated"] = 1793223945,
-["reason"] = "No unpaid payout matched this character's guild note.",
 ["state"] = "Completed",
-["acceptedOffer"] = {
+["offers"] = {
+{
 ["recipient"] = "Femboyvoker-Draenor",
 ["outgoing"] = 0,
-["timestamp"] = 1793223944,
 ["incoming"] = 0,
+["timestamp"] = 1793223944,
 },
+},
+["updated"] = 1793223945,
+["outgoing"] = 0,
 ["events"] = {
 "TRADE_SHOW",
 "TRADE_TARGET_ITEM_CHANGED",
@@ -2634,15 +2636,13 @@ GuildSheetData = {
 ["incoming"] = 0,
 ["targetAccepted"] = true,
 ["playerAccepted"] = true,
-["outgoing"] = 0,
-["offers"] = {
-{
+["acceptedOffer"] = {
 ["recipient"] = "Femboyvoker-Draenor",
 ["outgoing"] = 0,
-["incoming"] = 0,
 ["timestamp"] = 1793223944,
+["incoming"] = 0,
 },
-},
+["reason"] = "No unpaid payout matched this character's guild note.",
 },
 {
 ["recipient"] = "Coffeep-Blackrock",
@@ -2650,7 +2650,7 @@ GuildSheetData = {
 ["guild"] = "evolve@draenor",
 ["started"] = 1793299930,
 ["id"] = 10,
-["updated"] = 1793741815,
+["state"] = "Unconfirmed",
 ["offers"] = {
 {
 ["recipient"] = "Coffeep-Blackrock",
@@ -2665,7 +2665,7 @@ GuildSheetData = {
 ["timestamp"] = 1793299932,
 },
 },
-["state"] = "Unconfirmed",
+["updated"] = 1793741815,
 ["outgoing"] = 5586210000,
 ["events"] = {
 "TRADE_SHOW",
@@ -2785,7 +2785,7 @@ GuildSheetData = {
 ["guild"] = "evolve@draenor",
 ["started"] = 1793302320,
 ["id"] = 26,
-["updated"] = 1793741823,
+["state"] = "Unconfirmed",
 ["offers"] = {
 {
 ["recipient"] = "Gladrienn-Blackhand",
@@ -2800,7 +2800,7 @@ GuildSheetData = {
 ["timestamp"] = 1793302321,
 },
 },
-["state"] = "Unconfirmed",
+["updated"] = 1793741823,
 ["outgoing"] = 5586210000,
 ["events"] = {
 "TRADE_SHOW",
@@ -2847,6 +2847,13 @@ GuildSheetData = {
 ["guild"] = "evolve@draenor",
 ["started"] = 1793557932,
 ["id"] = 31,
+["reason"] = "No unpaid payout matched this character's guild note.",
+["acceptedOffer"] = {
+["recipient"] = "Entelligenz-Blackhand",
+["outgoing"] = 0,
+["incoming"] = 0,
+["timestamp"] = 1793557932,
+},
 ["offers"] = {
 {
 ["recipient"] = "Entelligenz-Blackhand",
@@ -2855,15 +2862,8 @@ GuildSheetData = {
 ["incoming"] = 0,
 },
 },
+["state"] = "Completed",
 ["outgoing"] = 0,
-["reason"] = "No unpaid payout matched this character's guild note.",
-["updated"] = 1793557934,
-["acceptedOffer"] = {
-["recipient"] = "Entelligenz-Blackhand",
-["outgoing"] = 0,
-["incoming"] = 0,
-["timestamp"] = 1793557932,
-},
 ["events"] = {
 "TRADE_SHOW",
 "PLAYER_TRADE_MONEY",
@@ -2905,7 +2905,7 @@ GuildSheetData = {
 ["playerAccepted"] = true,
 ["targetAccepted"] = false,
 ["incoming"] = 0,
-["state"] = "Completed",
+["updated"] = 1793557934,
 ["currentReadable"] = true,
 },
 {
@@ -2982,6 +2982,13 @@ GuildSheetData = {
 ["guild"] = "evolve@draenor",
 ["started"] = 1793558943,
 ["id"] = 34,
+["reason"] = "No unpaid payout matched this character's guild note.",
+["acceptedOffer"] = {
+["recipient"] = "Aeniatwo-Draenor",
+["outgoing"] = 0,
+["incoming"] = 0,
+["timestamp"] = 1793558943,
+},
 ["offers"] = {
 {
 ["recipient"] = "Aeniatwo-Draenor",
@@ -2990,15 +2997,8 @@ GuildSheetData = {
 ["incoming"] = 0,
 },
 },
+["state"] = "Completed",
 ["outgoing"] = 0,
-["reason"] = "No unpaid payout matched this character's guild note.",
-["updated"] = 1793558946,
-["acceptedOffer"] = {
-["recipient"] = "Aeniatwo-Draenor",
-["outgoing"] = 0,
-["incoming"] = 0,
-["timestamp"] = 1793558943,
-},
 ["events"] = {
 "TRADE_SHOW",
 "TRADE_TARGET_ITEM_CHANGED",
@@ -3030,7 +3030,7 @@ GuildSheetData = {
 ["playerAccepted"] = true,
 ["targetAccepted"] = true,
 ["incoming"] = 0,
-["state"] = "Completed",
+["updated"] = 1793558946,
 ["currentReadable"] = true,
 },
 {
@@ -3040,7 +3040,7 @@ GuildSheetData = {
 ["started"] = 1793566273,
 ["currentReadable"] = true,
 ["targetAccepted"] = false,
-["incoming"] = 0,
+["outgoing"] = 5586210000,
 ["offers"] = {
 {
 ["recipient"] = "Krakón-TarrenMill",
@@ -3056,7 +3056,16 @@ GuildSheetData = {
 },
 },
 ["updated"] = 1793566283,
+["incoming"] = 0,
+["payoutID"] = 114,
+["state"] = "Completed",
+["acceptedOffer"] = {
+["recipient"] = "Krakón-TarrenMill",
 ["outgoing"] = 5586210000,
+["timestamp"] = 1793566274,
+["incoming"] = 0,
+},
+["id"] = 35,
 ["events"] = {
 "TRADE_SHOW",
 "PLAYER_TRADE_MONEY",
@@ -3096,15 +3105,6 @@ GuildSheetData = {
 "TRADE_CLOSED",
 "UI_INFO_MESSAGE",
 },
-["state"] = "Completed",
-["acceptedOffer"] = {
-["recipient"] = "Krakón-TarrenMill",
-["outgoing"] = 5586210000,
-["timestamp"] = 1793566274,
-["incoming"] = 0,
-},
-["id"] = 35,
-["payoutID"] = 114,
 ["recipient"] = "Krakón-TarrenMill",
 },
 {
@@ -3114,17 +3114,15 @@ GuildSheetData = {
 ["started"] = 1793568206,
 ["id"] = 36,
 ["currentReadable"] = true,
+["updated"] = 1793568212,
+["reason"] = "No unpaid payout matched this character's guild note.",
 ["state"] = "Completed",
-["offers"] = {
-{
+["acceptedOffer"] = {
 ["recipient"] = "Flaywartwo-BronzeDragonflight",
 ["outgoing"] = 0,
-["incoming"] = 0,
 ["timestamp"] = 1793568206,
+["incoming"] = 0,
 },
-},
-["updated"] = 1793568212,
-["outgoing"] = 0,
 ["events"] = {
 "TRADE_SHOW",
 "PLAYER_TRADE_MONEY",
@@ -3172,13 +3170,15 @@ GuildSheetData = {
 ["incoming"] = 0,
 ["targetAccepted"] = true,
 ["playerAccepted"] = true,
-["acceptedOffer"] = {
+["outgoing"] = 0,
+["offers"] = {
+{
 ["recipient"] = "Flaywartwo-BronzeDragonflight",
 ["outgoing"] = 0,
-["timestamp"] = 1793568206,
 ["incoming"] = 0,
+["timestamp"] = 1793568206,
 },
-["reason"] = "No unpaid payout matched this character's guild note.",
+},
 },
 {
 ["sender"] = "Twosune-Draenor",
